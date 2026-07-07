@@ -9,7 +9,7 @@ Business Questions Addressed
 . Which individual products are the top 10 most profitable?
 . How does revenue trend monthly across years, by category?
 
-Self-directed skill test (additional questions I set for myself to test independent query-writing):**
+Self-directed skill test (additional questions I set for myself to test independent query-writing):
 . Which country has the most total order quantity overall?
 . Which year had the highest and lowest order quantity and revenue?
 . Which product had the most orders in 2015, and in which countries?
